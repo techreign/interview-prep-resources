@@ -287,6 +287,7 @@ JPMorgan SWE interviews include HackerRank OAs for campus roles and panel interv
 | Resource | Notes | Cost |
 |----------|-------|------|
 | [System Design Primer (GitHub)](https://github.com/donnemartin/system-design-primer) | Most-starred system design resource on GitHub | Free |
+| [URL Shortener Walkthrough](https://returnzero.dev/study/backend/design/url-shortener) | Worked design covering durable short codes, redirect caching, and which lookups survive a database outage | Free |
 | [ByteByteGo](https://bytebytego.com) | Visual system design explanations, covers all major interview topics | Free newsletter + paid book |
 | [Designing Data-Intensive Applications](https://dataintensive.net) | Best technical book for understanding distributed systems at depth | Paid book |
 | [Grokking System Design](https://www.educative.io/courses/grokking-the-system-design-interview) | Structured course on common design problems | Paid |
